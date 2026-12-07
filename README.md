@@ -22,8 +22,8 @@ Project video:
 Film Archive is a movie search website with a dark design and details. Users can search for films, browse popular movies and view short description of them.
 
 Technologies
-HTML – Website structure.
-CSS – Design and layout.
+HTML - Website structure.
+CSS - Design and layout.
 JavaScript - Search and website functionality.
 Fetch API - Getting live movie data.
 TMDB API - Movie information and posters.
